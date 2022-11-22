@@ -12,4 +12,4 @@ class Thread1 implements Runnable {
             System.out.print('-');
         }
     }
-} 
+}
